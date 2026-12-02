@@ -114,6 +114,13 @@
     "decimals": 6
   },
   {
+    "address": "uustx-core1rfxrg75fzuq5hgnnymjgsxj70d9w9cs8xuza7x",
+    "logoURI": "https://raw.githubusercontent.com/cosmos/chain-registry/master/coreum/images/ustx.png",
+    "name": "USTX",
+    "symbol": "USTX",
+    "decimals": 6
+  },
+  {
     "address": "uccd-core1hnwd78wappjmgygyzr9mwspm7uzytrkcp9pfvv",
     "logoURI": "https://raw.githubusercontent.com/foxwallet/tokenlist/main/img/CCD.webp",
     "name": "CCD",
